@@ -1,0 +1,56 @@
+{
+  "nombreApp": "VentasPOS",
+  "logoPath": "/logo/1771209172846.png",
+  "colorPrimario": "#62c2fe",
+  "moneda": "COP",
+  "comisionContraentregaPct": 5,
+  "comisionContraentrega": 5,
+  "quienPagaEnvioPorDefecto": "comprador",
+  "umbralStockBajo": 5,
+  "diasPromedioEntrega": 3,
+  "margenMinimoAlerta": 15,
+  "margenMinimoBloqueo": 0,
+  "tarifasEnvio": [
+    {
+      "transportadora": "Inter Rapidisimo",
+      "pesoMaxKg": 5,
+      "tarifa": 7000
+    },
+    {
+      "transportadora": "Inter Rapidisimo",
+      "pesoMaxKg": 5,
+      "tarifa": 14500
+    },
+    {
+      "transportadora": "Servientrega",
+      "pesoMaxKg": 5,
+      "tarifa": 12000
+    },
+    {
+      "transportadora": "TCC",
+      "pesoMaxKg": 5,
+      "tarifa": 11000
+    },
+    {
+      "transportadora": "Coordinadora",
+      "pesoMaxKg": 5,
+      "tarifa": 9500
+    }
+  ],
+  "ciudadesFrequentes": [
+    "Barranquilla",
+    "Bogota",
+    "Medellin",
+    "Cali",
+    "Cartagena",
+    "Santa Marta",
+    "Bucaramanga"
+  ],
+  "transportadorasActivas": [
+    "Servientrega",
+    "TCC",
+    "Inter Rapidisimo",
+    "Coordinadora"
+  ],
+  "actualizadoEn": "2026-02-16T03:36:15.923Z"
+}

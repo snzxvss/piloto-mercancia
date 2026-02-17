@@ -1,0 +1,32 @@
+[
+  {
+    "orderId": "f6029641-22da-4520-95b0-ec95610dbc51",
+    "monto": 96000,
+    "estado": "recibido",
+    "fechaEsperada": "2026-02-16",
+    "id": "04309e7e-fdea-4282-a105-678bbece9676",
+    "creadoEn": "2026-02-16T02:51:43.415Z",
+    "actualizadoEn": "2026-02-16T02:51:54.088Z",
+    "fechaRecibido": "2026-02-16T02:51:54.082Z"
+  },
+  {
+    "orderId": "81bcee47-4cbd-4834-9f2d-3b4eb9b4eafc",
+    "monto": 48000,
+    "estado": "recibido",
+    "fechaEsperada": "2026-02-16",
+    "id": "e9fb19f5-e4c0-4c41-b3b4-2247ffb53a2f",
+    "creadoEn": "2026-02-16T02:54:35.779Z",
+    "actualizadoEn": "2026-02-16T02:54:43.758Z",
+    "fechaRecibido": "2026-02-16T02:54:43.749Z"
+  },
+  {
+    "orderId": "06bb89bc-39da-47ec-b9f9-7720c6395491",
+    "monto": 48000,
+    "estado": "recibido",
+    "fechaEsperada": "2026-02-16",
+    "id": "887b3011-e6a1-401c-bac7-eb5e01a0f5c1",
+    "creadoEn": "2026-02-16T02:55:49.321Z",
+    "actualizadoEn": "2026-02-16T02:55:53.991Z",
+    "fechaRecibido": "2026-02-16T02:55:53.984Z"
+  }
+]

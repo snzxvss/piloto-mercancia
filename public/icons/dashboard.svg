@@ -1,0 +1,18 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgDash" x1="20" y1="16" x2="104" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="tileDash" x1="32" y1="30" x2="84" y2="94" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ECFEFF"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="28" fill="url(#bgDash)"/>
+  <rect x="30" y="30" width="28" height="28" rx="8" fill="url(#tileDash)"/>
+  <rect x="70" y="30" width="28" height="18" rx="7" fill="#CFFAFE"/>
+  <rect x="70" y="54" width="28" height="34" rx="7" fill="#A5F3FC"/>
+  <rect x="30" y="64" width="28" height="24" rx="8" fill="#7DD3FC"/>
+  <ellipse cx="42" cy="98" rx="26" ry="8" fill="#0E7490" fill-opacity="0.25"/>
+</svg>

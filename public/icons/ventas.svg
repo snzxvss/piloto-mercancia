@@ -1,0 +1,18 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgVent" x1="14" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#7C2D12"/>
+    </linearGradient>
+    <linearGradient id="chartVent" x1="34" y1="86" x2="96" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FEF3C7"/>
+      <stop offset="1" stop-color="#FCD34D"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="28" fill="url(#bgVent)"/>
+  <path d="M34 86H94" stroke="#FDBA74" stroke-width="6" stroke-linecap="round"/>
+  <path d="M36 82L52 64L64 72L88 44" stroke="url(#chartVent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="52" cy="64" r="5" fill="#FDE68A"/>
+  <circle cx="64" cy="72" r="5" fill="#FCD34D"/>
+  <circle cx="88" cy="44" r="5" fill="#FEF08A"/>
+</svg>

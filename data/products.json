@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "Canguro Bolso Silicona Diseños Exclusivos Impermeable",
+    "sku": "CAR-002",
+    "categoria": "Carteras",
+    "costoProducto": 32000,
+    "precioVenta": 48000,
+    "pesoKg": 0.5,
+    "fechaCompra": "2026-02-16",
+    "dimensiones": {
+      "largoCm": 8,
+      "anchoCm": 12,
+      "altoCm": 12
+    },
+    "variantes": [],
+    "fotos": [
+      "/uploads/b3668369-8339-4c21-9daa-ee19ed295794-1771210111879.jpg"
+    ],
+    "stockActual": 2,
+    "stockMinimo": 1,
+    "estado": "publicado",
+    "id": "b3668369-8339-4c21-9daa-ee19ed295794",
+    "creadoEn": "2026-02-16T02:48:30.022Z",
+    "actualizadoEn": "2026-02-16T02:55:49.312Z"
+  }
+]

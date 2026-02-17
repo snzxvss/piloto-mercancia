@@ -1,0 +1,97 @@
+[
+  {
+    "clienteNombre": "Camilo Sanz",
+    "clienteTelefono": "3023606047",
+    "clienteDireccion": "Carrrera 10D #115-53",
+    "ciudadDestino": "Barranquilla",
+    "tipoEnvio": "local",
+    "metodoEntregaLocal": "rappi",
+    "items": [
+      {
+        "productId": "b3668369-8339-4c21-9daa-ee19ed295794",
+        "productoNombre": "Canguro Bolso Silicona Diseños Exclusivos Impermeable",
+        "cantidad": 2,
+        "precioUnitario": 48000,
+        "costoUnitario": 32000,
+        "subtotal": 96000
+      }
+    ],
+    "subtotal": 96000,
+    "costoEnvio": 15000,
+    "total": 96000,
+    "estado": "entregada",
+    "quienPagaEnvio": "dividido",
+    "fechaPedido": "2026-02-16",
+    "numero": "ORD-001",
+    "id": "f6029641-22da-4520-95b0-ec95610dbc51",
+    "creadoEn": "2026-02-16T02:51:43.367Z",
+    "actualizadoEn": "2026-02-16T02:51:54.105Z",
+    "fechaConfirmacion": "2026-02-16T02:51:48.712Z",
+    "fechaEnvio": "2026-02-16T02:51:50.751Z",
+    "fechaEntregaReal": "2026-02-16T02:51:54.094Z"
+  },
+  {
+    "clienteNombre": "Camilo Sanz",
+    "clienteTelefono": "3023606047",
+    "clienteDireccion": "Carrrera 10D #115-53",
+    "ciudadDestino": "Barranquilla",
+    "tipoEnvio": "local",
+    "metodoEntregaLocal": "indriver",
+    "items": [
+      {
+        "productId": "b3668369-8339-4c21-9daa-ee19ed295794",
+        "productoNombre": "Canguro Bolso Silicona Diseños Exclusivos Impermeable",
+        "cantidad": 1,
+        "precioUnitario": 48000,
+        "costoUnitario": 32000,
+        "subtotal": 48000
+      }
+    ],
+    "subtotal": 48000,
+    "costoEnvio": 10000,
+    "total": 58000,
+    "estado": "entregada",
+    "quienPagaEnvio": "comprador",
+    "fechaPedido": "2026-02-16",
+    "numero": "ORD-002",
+    "id": "81bcee47-4cbd-4834-9f2d-3b4eb9b4eafc",
+    "creadoEn": "2026-02-16T02:54:35.750Z",
+    "actualizadoEn": "2026-02-16T02:54:43.799Z",
+    "fechaConfirmacion": "2026-02-16T02:54:38.280Z",
+    "fechaEnvio": "2026-02-16T02:54:40.201Z",
+    "fechaEntregaReal": "2026-02-16T02:54:43.766Z"
+  },
+  {
+    "clienteNombre": "Camilo Sanz",
+    "clienteTelefono": "3023606047",
+    "clienteDireccion": "Carrrera 10D #115-53",
+    "ciudadDestino": "Cali",
+    "tipoEnvio": "nacional",
+    "transportadora": "TCC",
+    "numeroGuia": "1564514",
+    "items": [
+      {
+        "productId": "b3668369-8339-4c21-9daa-ee19ed295794",
+        "productoNombre": "Canguro Bolso Silicona Diseños Exclusivos Impermeable",
+        "cantidad": 1,
+        "precioUnitario": 48000,
+        "costoUnitario": 32000,
+        "subtotal": 48000
+      }
+    ],
+    "subtotal": 48000,
+    "costoEnvio": 11000,
+    "total": 59000,
+    "estado": "entregada",
+    "quienPagaEnvio": "comprador",
+    "fechaPedido": "2026-02-16",
+    "notas": "Transportadora: TCC | Guia: 1564514",
+    "numero": "ORD-003",
+    "id": "06bb89bc-39da-47ec-b9f9-7720c6395491",
+    "creadoEn": "2026-02-16T02:55:49.292Z",
+    "actualizadoEn": "2026-02-16T02:55:54.002Z",
+    "fechaConfirmacion": "2026-02-16T02:55:51.828Z",
+    "fechaEnvio": "2026-02-16T02:55:52.987Z",
+    "fechaEntregaReal": "2026-02-16T02:55:53.998Z"
+  }
+]
